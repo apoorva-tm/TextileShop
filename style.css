@@ -1,0 +1,142 @@
+*{
+     font-family: "Roboto", sans-serif;
+     background-color: #FFFF;
+     color: #1F2937;
+     }
+
+ h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        /* Teal accent color */
+        .text-teal {
+            color: #0D9488; /* Tailwind Teal-600 */
+        }
+        /* Teal button style */
+        .btn-teal {
+            background-color: #0D9488;
+            color: #FFFFFF; /* White text on teal button */
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-weight: 600;
+        }
+        .btn-teal:hover {
+            background-color: #0F766E; /* Darker teal on hover */
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px -5px rgba(13, 148, 136, 0.5);
+        }
+        .product-card {
+            transition: all 0.3s ease-in-out;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Lighter shadow for light mode */
+            border: 1px solid #F3F4F6;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+        /* Styling for the Hero Text */
+        .hero-text-shadow {
+            text-shadow: 0 0 10px rgba(0, 0, 0, 0.05); /* Subtle contrast on light background */
+        }
+
+        /* --- New Animation Styles --- */
+
+        /* Parallax container for Hero */
+        .hero-parallax-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            will-change: transform; /* Performance optimization */
+        }
+/* Flip animation container */
+.flip-container {
+  perspective: 1000px; /* adds 3D depth */
+}
+
+/* Inner wrapper that rotates */
+.flip-inner {
+  position: relative;
+  width: 100%;
+  height: 20rem; /* same as h-80 */
+  transform-style: preserve-3d;
+  transition: transform 0.8s ease;
+}
+
+/* Flip when hovered */
+.flip-container:hover .flip-inner {
+  transform: rotateY(180deg);
+}
+
+/* Front and Back faces */
+.flip-front,
+.flip-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; /* hides the other side when flipped */
+}
+
+/* Back image flipped */
+.flip-back {
+  transform: rotateY(180deg);
+}
+.perspective {
+    perspective: 1000px;
+  }
+  .transform-style-preserve-3d {
+    transform-style: preserve-3d;
+  }
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+  .rotate-y-180 {
+    transform: rotateY(180deg);
+  }
+        /* Scroll Fade-in Animation Classes */
+        .hidden-element {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1s cubic-bezier(0.17, 0.55, 0.55, 1), transform 1s cubic-bezier(0.17, 0.55, 0.55, 1);
+        }
+        .show-element {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        /* Enhanced Category Hover Effect */
+        .category-link {
+            transition: all 0.3s ease-in-out;
+        }
+        .category-link:hover .category-overlay {
+            opacity: 0; /* Makes the image brighter on hover */
+        }
+        .category-overlay {
+            transition: opacity 0.5s;
+        }
+
+        /* Testimonial Animation (Simple Fade) */
+        .testimonial-fade-container {
+            position: relative;
+            height: 5rem; /* Ensure container has height */
+        }
+        .testimonial-item {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            opacity: 0;
+            animation: testimonial-cycle 24s infinite;
+        }
+        /* Delay each item for cycling effect */
+        .testimonial-item:nth-child(1) { animation-delay: 0s; }
+        .testimonial-item:nth-child(2) { animation-delay: 8s; }
+        .testimonial-item:nth-child(3) { animation-delay: 16s; }
+
+        @keyframes testimonial-cycle {
+            0% { opacity: 0; transform: translateY(10px); }
+            5% { opacity: 1; transform: translateY(0); }
+            28% { opacity: 1; transform: translateY(0); }
+            33% { opacity: 0; transform: translateY(-10px); }
+            100% { opacity: 0; }
+        }
+    

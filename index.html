@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="https://i.pinimg.com/1200x/4e/36/6b/4e366bff4352f7e4fe57d3b5c58bacd8.jpg">
+  <title>LOOMA</title>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&family=Inconsolata:wght@200..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+  <!-- ✅ Official Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased text-gray-900">
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-50 bg-white shadow-lg border-b border-gray-200">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex justify-between items-center">
+      <a href="#" class="text-3xl font-extrabold text-teal font-['Playfair_Display'] tracking-widest">L O O M A</a>
+      <div class="hidden md:flex space-x-10 text-lg font-medium text-gray-700">
+        <a href="#featured" class="hover:text-teal transition duration-200">New In</a>
+        <a href="#categories" class="hover:text-teal transition duration-200">Collections</a>
+        <a href="#lookbook" class="hover:text-teal transition duration-200">Lookbook</a>
+        <a href="#mission" class="hover:text-teal transition duration-200">The Brand</a>
+        <a href="#" class="text-teal border border-teal px-4 py-1 rounded-full text-sm hover:bg-teal hover:text-teal-700 transition duration-150">Sign In</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="hero" class="relative bg-white text-gray-900 min-h-[90vh] flex items-center justify-center p-4 border-b border-gray-100 overflow-hidden">
+      <div class="relative z-10 text-center max-w-5xl pt-16 pb-16">
+        <h1 class="text-5xl sm:text-7xl lg:text-9xl font-black mb-8 leading-tight uppercase hero-text-shadow">
+          Crafted for <span class="text-teal">Every</span> You
+        </h1>
+        <p class="text-xl sm:text-2xl mb-12 font-extralight max-w-3xl mx-auto text-gray-700">
+          Discover the 'Looma' collection—where pristine tailoring meets enduring design. Clean lines. Ethical luxury.
+        </p>
+        <a href="#featured" class="btn-teal inline-block px-12 py-4 text-xl rounded-full shadow-lg hover:bg-teal-700 transition duration-300">
+          SHOP THE NEW DROP
+        </a>
+      </div>
+    </section>
+
+    <!-- FEATURED SECTION -->
+    <section id="featured" class="section-to-animate py-20 md:py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 bg-gray-50">
+      <h2 class="text-5xl font-extrabold text-center mb-16 text-gray-900 font-['Playfair_Display']">Seasonal Focus</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-4 lg:grid-cols-4 gap-8">
+
+        <!-- Product Card 1 -->
+        <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg">
+          <div class="flip-container">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="https://placehold.co/600x800/e0f2f1/0d9488?text=The+Linen+Tunic" alt="Front View" class="w-full h-80 object-cover" />
+              </div>
+              <div class="flip-back">
+                <img src="https://i.pinimg.com/1200x/ed/b4/b4/edb4b419fe5881cf1514a4d9d03c90af.jpg" alt="Back View" class="w-full h-80 object-cover" />
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl mb-2 font-['Playfair_Display'] text-gray-900">The Linen Tunic</h3>
+            <p class="text-gray-500 mb-4 text-sm">Women's Summer Essentials</p>
+            <p class="text-3xl font-bold text-teal text-center">$195</p>
+            <button class="btn-teal bg-teal-500 text-white w-full mt-3 py-3 rounded-lg hover:bg-teal-600 transition">Add to Cart</button>
+          </div>
+        </div>
+          <!-- Product Card 2 -->
+         <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg">
+          <div class="flip-container">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="https://placehold.co/600x800/d1d5db/4b5563?text=Merino+Crewneck" alt="Front View" class="w-full h-80 object-cover" />
+              </div>
+              <div class="flip-back">
+                <img src="https://i.pinimg.com/1200x/95/9a/51/959a51e94050bd4a87df83457be33816.jpg" alt="Back View" class="w-full h-80 object-cover" />
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl mb-2 font-['Playfair_Display'] text-gray-900">Merino Crewneck</h3>
+            <p class="text-gray-500 mb-4 text-sm">Men's Essential Knitwear</p>
+            <p class="text-3xl font-bold text-teal text-center">$145</p>
+            <button class="btn-teal bg-teal-500 text-white w-full mt-3 py-3 rounded-lg hover:bg-teal-600 transition">Add to Cart</button>
+          </div>
+        </div>
+        <!-- Product Card 3 -->
+         <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg">
+          <div class="flip-container">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="https://placehold.co/600x800/d4d4d4/737373?text=High-Rise+Denim" alt="Front View" class="w-full h-80 object-cover" />
+              </div>
+              <div class="flip-back">
+                <img src="https://i.pinimg.com/736x/94/7c/f0/947cf07167c4d9e42da60ee7459e4348.jpg" alt="Back View" class="w-full h-80 object-cover" />
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl mb-2 font-['Playfair_Display'] text-gray-900">The Classic Denim</h3>
+            <p class="text-gray-500 mb-4 text-sm">Women's Denim</p>
+            <p class="text-3xl font-bold text-teal text-center">$99</p>
+            <button class="btn-teal bg-teal-500 text-white w-full mt-3 py-3 rounded-lg hover:bg-teal-600 transition">Add to Cart</button>
+          </div>
+        </div>
+          <!-- Product Card 4 -->
+  <div class="product-card bg-white rounded-xl overflow-hidden shadow-lg">
+          <div class="flip-container">
+            <div class="flip-inner">
+              <div class="flip-front">
+                <img src="https://placehold.co/600x800/a5b4fc/4338CA?text=Tailored+Jacket" alt="Front View" class="w-full h-80 object-cover" />
+              </div>
+              <div class="flip-back">
+                <img src="https://i.pinimg.com/736x/89/59/2d/89592db9afe519ba2a7325f248d34445.jpg" alt="Back View" class="w-full h-80 object-cover" />
+              </div>
+            </div>
+          </div>
+          <div class="p-6">
+            <h3 class="text-2xl mb-2 font-['Playfair_Display'] text-gray-900">The Tailored Blazer</h3>
+            <p class="text-gray-500 mb-4 text-sm">Men's Precision Outerwear</p>
+            <p class="text-3xl font-bold text-teal text-center">$260</p>
+            <button class="btn-teal bg-teal-500 text-white w-full mt-3 py-3 rounded-lg hover:bg-teal-600 transition">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   <section id="categories" class="section-to-animate bg-gray-50 py-20 md:py-32 px-4 sm:px-6 lg:px-8 ">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="text-5xl font-extrabold text-center mb-16 text-gray-900 font-['Playfair_Display']">Explore Clarity</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+                    <!-- Category 1: Women - 2 column span for visual weight -->
+                    <a href="#" class="category-link relative block h-96 rounded-xl overflow-hidden shadow-xl group transition duration-300 transform hover:scale-[1.01] md:col-span-2 border border-gray-200">
+                        <img src="https://placehold.co/1200x900/d6d3d1/44403C?text=Women's+Minimal+Style" 
+                            
+                             alt="Women's Collection" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-80">
+                        <div class="category-overlay absolute inset-0 bg-black bg-opacity-10 transition duration-500"></div>
+                        <div class="absolute flex items-end p-8">
+                            <h3 class="text-5xl font-bold text-white tracking-widest font-['Playfair_Display']">WOMEN'S</h3>
+                        </div>
+                    </a>
+
+                    <!-- Category 2: Men -->
+                    <a href="#" class="category-link relative block h-96 rounded-xl overflow-hidden shadow-xl group transition duration-300 transform hover:scale-[1.01] border border-gray-200">
+                        <img src="https://placehold.co/600x900/e7e5e4/44403C?text=Men's+Clean+Look" 
+                            
+                             alt="Men's Collection" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-80">
+                        <div class="category-overlay absolute bg-black bg-opacity-10 transition duration-500"></div>
+                        <div class="absolute  flex items-end p-8">
+                            <h3 class="text-3xl font-bold text-white tracking-widest font-['Playfair_Display']">MEN'S</h3>
+                        </div>
+                    </a>
+
+                    <!-- Category 3: Accessories -->
+                    <a href="#" class="category-link relative block h-96 rounded-xl overflow-hidden shadow-xl group transition duration-300 transform hover:scale-[1.01] border border-gray-200">
+                        <img src="https://placehold.co/600x900/bdbdbd/424242?text=Clean+Accessories" 
+                            
+                             alt="Accessory Collection" class="w-full h-full object-cover transition duration-500 group-hover:scale-105 opacity-80">
+                        <div class="category-overlay absolute  bg-black bg-opacity-10 transition duration-500"></div>
+                        <div class="absolute  flex items-end p-8">
+                            <h3 class="text-3xl font-bold text-white tracking-widest font-['Playfair_Display']">LEATHER</h3>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+ <section class="py-20 bg-white px-4 sm:px-6 lg:px-8 section-to-animate ">
+            <div class="max-w-3xl mx-auto text-center">
+                <p class="text-teal font-semibold mb-3 tracking-wider uppercase">Enduring Quality</p>
+                <h2 class="text-5xl font-extrabold text-gray-900 mb-8 font-['Playfair_Display']">Customer Voices</h2>
+                
+                <!-- Animated Testimonial Carousel (Simulated) -->
+                <div class="testimonial-fade-container mt-12 mb-16 h-32 flex items-center justify-center">
+                    
+                    <blockquote class="testimonial-item text-xl italic text-gray-700">
+                        "The quality and fit of the Merino Crewneck are unmatched. A true investment piece."
+                        <footer class="mt-4 text-base font-medium text-teal">— Liam K.</footer>
+                    </blockquote>
+
+                    <blockquote class="testimonial-item text-xl italic text-gray-700">
+                        "LOOMA's commitment to sustainability is why I shop here. Fashion I can feel good about."
+                        <footer class="mt-4 text-base font-medium text-teal">— Sofia M.</footer>
+                    </blockquote>
+
+                    <blockquote class="testimonial-item text-xl italic text-gray-700">
+                        "Finally, minimalist luxury that doesn't sacrifice comfort. The Linen Tunic is perfect."
+                        <footer class="mt-4 text-base font-medium text-teal">— Chen W.</footer>
+                    </blockquote>
+
+                </div>
+
+            </div>
+        </section>
+           <section id="design-focus" class="section-to-animate bg-gray-100 py-16 ">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="relative h-[400px] rounded-xl overflow-hidden shadow-2xl">
+                    <img src="https://placehold.co/1920x400/0D9488/FFFFFF?text=Material+Excellence+Banner" 
+                         
+                         alt="Material excellence banner with light texture" 
+                         class="w-full h-full object-cover opacity-90">
+                    <div class="absolute  flex flex-col items-center justify-center bg-black bg-opacity-30 p-8">
+                        <h3 class="text-6xl font-black text-white mb-4 font-['Playfair_Display']">Material Excellence</h3>
+                        <p class="text-xl text-white opacity-80 max-w-2xl text-center">
+                            Feel the difference of ethically sourced cashmere, silk, and organic cotton. Quality you deserve.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+          <section id="mission" class="section-to-animate py-20 md:py-32 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 bg-white ">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="lg:order-2">
+                    <img src="https://placehold.co/800x600/e5e7eb/1f2937?text=LOOMA+Sustainability" 
+                         
+                         alt="Close-up of high-quality fabric texture on a light background" 
+                         class="w-full h-auto rounded-xl shadow-xl border border-gray-200">
+                </div>
+                <div class="lg:order-1">
+                    <p class="text-teal font-semibold mb-3 tracking-wider uppercase">Our Foundation</p>
+                    <h2 class="text-5xl font-extrabold text-gray-900 mb-8 font-['Playfair_Display']">The Purity of Process.</h2>
+                    <p class="text-lg text-gray-700 mb-8">
+                        **LOOMA** is defined by responsible minimalism. We focus on low-impact production and circularity, ensuring every staple piece in your wardrobe is a statement of both style and sustainability.
+                    </p>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="text-teal mr-3 mt-1">&#10003;</span> 
+                            <span>**Organic Linen & Cotton:** Sourced from European farms with transparent reporting.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-teal mr-3 mt-1">&#10003;</span> 
+                            <span>**Zero Waste Philosophy:** Garments made on demand to minimize surplus.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-teal mr-3 mt-1">&#10003;</span> 
+                            <span>**Free Alterations:** Encouraging longevity and perfect fit for every customer.</span>
+                        </li>
+                    </ul>
+                    <a href="#" class="inline-block mt-10 text-teal font-semibold text-lg border-b border-teal hover:text-teal-700 transition duration-150">
+                        Explore Our Ethics &rarr;
+                    </a>
+                </div>
+            </div>
+        </section>
+
+         <!-- 8. Final CTA Banner (White and Teal) -->
+     <section class="bg-teal-600 py-20 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-5xl mx-auto bg-white text-center py-16 px-6 rounded-none shadow-md">
+    <h2 class="text-4xl sm:text-5xl font-extrabold mb-4 text-gray-900 font-['Playfair_Display']">
+      Elevate Your Wardrobe.
+    </h2>
+    <p class="text-lg sm:text-xl mb-8 text-gray-700">
+      Subscribe for exclusive style guides and early access to limited edition drops.
+    </p>
+
+    <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+      <input
+        type="email"
+        placeholder="Your minimalist email address"
+        class="px-6 py-4 rounded-lg border border-teal-200 text-gray-700 placeholder-gray-500 w-full sm:w-96 focus:outline-none"
+      />
+      <button
+        class="px-8 py-4 bg-gray-900 text-white font-bold rounded-lg shadow-md"
+      >
+        JOIN LOOMA
+      </button>
+    </div>
+  </div>
+</section>
+
+  </main>
+  <footer class="bg-[#0d1321] text-gray-900">
+  <div class="bg-white py-16 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12">
+      <!-- Col 1: Logo & Mission -->
+      <div>
+        <a href="#" class="text-3xl font-extrabold tracking-[0.25em] text-teal-600 font-['Playfair_Display']">L O O M A</a>
+        <p class="text-sm text-gray-500 mt-4 max-w-xs">
+          Pure style, ethical materials. The future of enduring fashion.
+        </p>
+      </div>
+
+      <!-- Col 2: Shop Links -->
+      <div>
+        <h4 class="font-semibold mb-4 text-teal-600 uppercase tracking-wide">SHOP</h4>
+        <ul class="space-y-3 text-sm text-gray-800">
+          <li><a href="#" class="hover:text-teal-600">New Minimalism</a></li>
+          <li><a href="#">Permanent Collection</a></li>
+          <li><a href="#">Lookbook</a></li>
+          <li><a href="#">Find a Store</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Support Links -->
+      <div>
+        <h4 class="font-semibold mb-4 text-teal-600 uppercase tracking-wide">SUPPORT</h4>
+        <ul class="space-y-3 text-sm text-gray-800">
+          <li><a href="#">Contact & Appointment</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Warranty</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Connect -->
+      <div>
+        <h4 class="font-semibold mb-4 text-teal-600 uppercase tracking-wide">CONNECT</h4>
+        <p class="text-sm text-gray-500 mb-4">A life less complicated. Join us.</p>
+        <div class="flex space-x-5 mt-4 text-gray-500">
+          <span class="text-base font-semibold cursor-pointer">IG</span>
+          <span class="text-base font-semibold cursor-pointer">FB</span>
+          <span class="text-base font-semibold cursor-pointer">PI</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-white border-t border-gray-200 py-6">
+    <p class="text-center text-xs text-gray-500">
+      © 2025 LOOMA Modern Essentials. All rights reserved. | Simple. Sustainable. Stylish.
+    </p>
+  </div>
+</footer>
+
+
+</body>
+</html>
